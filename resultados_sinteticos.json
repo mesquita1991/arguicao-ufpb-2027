@@ -1,0 +1,152 @@
+{
+  "principal": {
+    "positivos": 17,
+    "negativos": 35,
+    "indeterminados": 8,
+    "classificaveis": 52,
+    "proporcao_pct": 32.6923,
+    "ic95_wilson_pct": [
+      21.5221,
+      46.2438
+    ],
+    "extremos_pct": [
+      28.3333,
+      41.6667
+    ]
+  },
+  "secundario": {
+    "positivos": 33,
+    "negativos": 24,
+    "indeterminados": 3,
+    "classificaveis": 57,
+    "proporcao_pct": 57.8947,
+    "ic95_wilson_pct": [
+      44.9801,
+      69.8124
+    ],
+    "extremos_pct": [
+      55.0,
+      60.0
+    ]
+  },
+  "recente": {
+    "positivos": 15,
+    "negativos": 33,
+    "indeterminados": 7,
+    "classificaveis": 48,
+    "proporcao_pct": 31.25,
+    "ic95_wilson_pct": [
+      19.9457,
+      45.3331
+    ],
+    "extremos_pct": [
+      27.2727,
+      40.0
+    ]
+  },
+  "atual": {
+    "positivos": 8,
+    "negativos": 24,
+    "indeterminados": 5,
+    "classificaveis": 32,
+    "proporcao_pct": 25.0,
+    "ic95_wilson_pct": [
+      13.2524,
+      42.1066
+    ],
+    "extremos_pct": [
+      21.6216,
+      35.1351
+    ]
+  },
+  "anterior": {
+    "positivos": 9,
+    "negativos": 11,
+    "indeterminados": 3,
+    "classificaveis": 20,
+    "proporcao_pct": 45.0,
+    "ic95_wilson_pct": [
+      25.8198,
+      65.7915
+    ],
+    "extremos_pct": [
+      39.1304,
+      52.1739
+    ]
+  },
+  "grupos": {
+    "sem manifestação": 24,
+    "manifestação sem repercussão": 11,
+    "com repercussão": 17,
+    "indeterminado": 8
+  },
+  "fluxo": {
+    "entrevista_concluida": 60,
+    "elegivel_recusou": 8,
+    "inelegivel": 10,
+    "elegibilidade_nao_confirmada": 10,
+    "nao_localizado": 12
+  },
+  "acoes": {
+    "reducao": {
+      "positivos": 5,
+      "negativos": 44,
+      "indeterminados": 11,
+      "classificaveis": 49,
+      "proporcao_pct": 10.2041,
+      "ic95_wilson_pct": [
+        4.438,
+        21.7564
+      ],
+      "extremos_pct": [
+        8.3333,
+        26.6667
+      ]
+    },
+    "suspensao": {
+      "positivos": 4,
+      "negativos": 56,
+      "indeterminados": 0,
+      "classificaveis": 60,
+      "proporcao_pct": 6.6667,
+      "ic95_wilson_pct": [
+        2.6229,
+        15.9254
+      ],
+      "extremos_pct": [
+        6.6667,
+        6.6667
+      ]
+    },
+    "interrupcao": {
+      "positivos": 4,
+      "negativos": 56,
+      "indeterminados": 0,
+      "classificaveis": 60,
+      "proporcao_pct": 6.6667,
+      "ic95_wilson_pct": [
+        2.6229,
+        15.9254
+      ],
+      "extremos_pct": [
+        6.6667,
+        6.6667
+      ]
+    },
+    "atendimento": {
+      "positivos": 9,
+      "negativos": 51,
+      "indeterminados": 0,
+      "classificaveis": 60,
+      "proporcao_pct": 15.0,
+      "ic95_wilson_pct": [
+        8.0974,
+        26.1146
+      ],
+      "extremos_pct": [
+        15.0,
+        15.0
+      ]
+    }
+  }
+}

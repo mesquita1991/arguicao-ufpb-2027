@@ -1,0 +1,46 @@
+﻿id_ficticio,id_evento,manifestacao,nova_agravada,temporalmente_elegivel,reducao,suspensao,interrupcao,atendimento,observacao_ficticia
+F004,F004-M01,fadiga habitual,N,S,N,N,N,N,sem alteração do sintoma basal
+F008,F008-M01,fadiga habitual,N,S,N,N,N,N,sem alteração do sintoma basal
+F012,F012-M01,fadiga habitual,N,S,N,N,N,N,sem alteração do sintoma basal
+F016,F016-M01,fadiga habitual,N,S,N,N,N,N,sem alteração do sintoma basal
+F020,F020-M01,fadiga habitual,N,S,N,N,N,N,sem alteração do sintoma basal
+F024,F024-M01,fadiga habitual,N,S,N,N,N,N,sem alteração do sintoma basal
+F025,F025-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F026,F026-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F027,F027-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F028,F028-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F029,F029-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F030,F030-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F031,F031-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F032,F032-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F033,F033-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F034,F034-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F035,F035-M01,boca seca,S,S,N,N,N,N,sem conduta atribuída
+F036,F036-M01,tontura,S,S,S,N,N,S,participante atribui medida à manifestação
+F037,F037-M01,tontura,S,S,N,S,N,N,participante atribui medida à manifestação
+F038,F038-M01,tontura,S,S,N,N,S,N,participante atribui medida à manifestação
+F039,F039-M01,tontura,S,S,N,N,N,S,participante atribui medida à manifestação
+F039,F039-M02,sonolência,S,S,I,N,N,N,segunda manifestação; primeira já assegura positivo
+F040,F040-M01,tontura,S,S,S,N,N,S,participante atribui medida à manifestação
+F041,F041-M01,tontura,S,S,N,S,N,N,participante atribui medida à manifestação
+F042,F042-M01,tontura,S,S,N,N,S,N,participante atribui medida à manifestação
+F043,F043-M01,tontura,S,S,N,N,N,S,participante atribui medida à manifestação
+F044,F044-M01,tontura,S,S,S,N,N,S,participante atribui medida à manifestação
+F045,F045-M01,tontura,S,S,N,S,N,N,participante atribui medida à manifestação
+F045,F045-M02,sonolência,S,S,I,N,N,N,segunda manifestação; primeira já assegura positivo
+F046,F046-M01,tontura,S,S,N,N,S,N,participante atribui medida à manifestação
+F047,F047-M01,tontura,S,S,N,N,N,S,participante atribui medida à manifestação
+F048,F048-M01,tontura,S,S,S,N,N,S,participante atribui medida à manifestação
+F049,F049-M01,tontura,S,S,N,S,N,N,participante atribui medida à manifestação
+F050,F050-M01,tontura,S,S,N,N,S,N,participante atribui medida à manifestação
+F051,F051-M01,tontura,S,S,N,N,N,S,participante atribui medida à manifestação
+F051,F051-M02,sonolência,S,S,I,N,N,N,segunda manifestação; primeira já assegura positivo
+F052,F052-M01,tontura,S,S,S,N,N,S,participante atribui medida à manifestação
+F053,F053-M01,sonolência,S,S,I,N,N,N,"manifestação confirmada, repercussão não esclarecida"
+F054,F054-M01,sonolência,S,S,I,N,N,N,"manifestação confirmada, repercussão não esclarecida"
+F055,F055-M01,sonolência,S,S,I,N,N,N,"manifestação confirmada, repercussão não esclarecida"
+F056,F056-M01,sonolência,S,S,I,N,N,N,"manifestação confirmada, repercussão não esclarecida"
+F057,F057-M01,sonolência,S,S,I,N,N,N,"manifestação confirmada, repercussão não esclarecida"
+F058,F058-M01,tontura,I,I,I,N,N,N,novidade e período incertos; ação não esclarecida
+F059,F059-M01,tontura,I,I,I,N,N,N,novidade e período incertos; ação não esclarecida
+F060,F060-M01,tontura,I,I,I,N,N,N,novidade e período incertos; ação não esclarecida
